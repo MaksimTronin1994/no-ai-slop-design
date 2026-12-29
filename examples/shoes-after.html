@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoleMate, shoe repairs at 3 Mill Lane</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#201410;--grey:#62564f;--ox:#7d2418;--tan:#bd7c43;--dark:#35201a;--thread:#f6ddb0;--slip:#ffd43b;--line:#e4dedb}
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:400 17px/1.45 "Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ox);outline-offset:3px}
+.wrap{width:min(1200px,100% - 40px);margin:0 auto}
+header{display:flex;align-items:baseline;gap:32px;padding:22px 0;flex-wrap:wrap}
+.name{font-size:28px;font-weight:800;letter-spacing:-.02em;color:var(--ox);text-decoration:none}
+nav{display:flex;gap:24px;margin-left:auto}
+nav a,header .tel{text-decoration:none;padding:6px 0}
+nav a:hover,header .tel:hover{text-decoration:underline;text-underline-offset:4px}
+header .tel{font-weight:800}
+
+.stage{position:relative;padding-top:8px}
+h1{position:absolute;top:14px;left:0;z-index:1;font-size:clamp(34px,5.6vw,76px);font-weight:800;line-height:1;letter-spacing:-.025em;max-width:8.6em;text-wrap:balance}
+.big{display:block;width:100%;height:auto}
+.prices{display:grid;list-style:none;position:relative;height:126px}
+.prices li{position:absolute;top:0;padding-top:8px;width:290px}
+.prices li:nth-child(1){left:11.43%}
+.prices li:nth-child(2){left:41.9%}
+.prices li:nth-child(3){left:80.95%;width:auto;right:0}
+.price{display:block;font-size:44px;font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.price small{font-size:20px;font-weight:600;letter-spacing:0}
+h3{font-size:20px;font-weight:800}
+.prices p{color:var(--grey)}
+.thumb{display:none}
+
+.lower{display:grid;grid-template-columns:7fr 5fr;gap:80px;padding-top:88px;padding-bottom:88px;align-items:start}
+h2{font-size:34px;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.slip{background:var(--slip);padding:36px 40px 40px 72px;position:relative;
+ -webkit-mask:radial-gradient(circle 11px at 40px 0,#0000 98%,#000) ,radial-gradient(circle 11px at 40px 100%,#0000 98%,#000);-webkit-mask-composite:source-in;mask-composite:intersect}
+.slip::before{content:"";position:absolute;left:39px;top:16px;bottom:16px;border-left:2px dashed #20141066}
+.slip p{margin-top:8px;max-width:34em}
+.slip form{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;align-items:stretch}
+.slip label{display:block;width:100%;font-weight:600;margin-bottom:-4px}
+input{font:800 40px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:.3em;width:6.2em;max-width:100%;padding:12px 16px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
+button{font:800 18px "Bricolage Grotesque",system-ui,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:6px;padding:0 26px;min-height:68px;cursor:pointer}
+button:hover{background:var(--ox)}
+.slip output{display:block;min-height:1.45em;margin:12px 0;font-weight:600}
+.keep{font-weight:600}
+
+address{font-style:normal;font-size:52px;font-weight:800;line-height:1;letter-spacing:-.025em;margin:0 0 22px;color:var(--ox)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+td{text-align:right}
+.call{display:block;margin-top:20px;padding-top:4px;font-size:28px;font-weight:800;text-decoration:none}
+.call:hover{text-decoration:underline;text-underline-offset:5px}
+footer{background:var(--ox);color:#fff;padding:28px 0}
+
+@media(max-width:1000px){
+ .lower{grid-template-columns:1fr;gap:56px}
+}
+@media(max-width:1100px) and (min-width:861px){.prices li:nth-child(3){left:auto}}
+@media(max-width:860px){
+ header{gap:8px 20px;padding:16px 0}
+ nav a{white-space:nowrap}
+ header .tel{margin-left:auto}
+ nav{order:3;width:100%;margin:0;gap:22px}
+ h1{position:static;font-size:44px;margin:10px 0 18px;max-width:9em}
+ .big{width:calc(100% + 20px);margin-left:-10px}
+ .leads{display:none}
+ .prices{height:auto;display:block;margin-top:20px}
+ .prices li,.prices li:nth-child(n){position:static;width:auto;display:grid;grid-template-columns:1fr 140px;column-gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+ .prices li>div{grid-column:1;grid-row:1}
+ .thumb{display:block;grid-column:2;grid-row:1;width:140px;height:50px}
+ .price{font-size:36px}
+ .lower{padding-top:40px;padding-bottom:56px}
+ .slip{margin:0;padding:30px 20px 24px 50px;-webkit-mask-image:radial-gradient(circle 9px at 28px 0,#0000 98%,#000),radial-gradient(circle 9px at 28px 100%,#0000 98%,#000);mask-image:radial-gradient(circle 9px at 28px 0,#0000 98%,#000),radial-gradient(circle 9px at 28px 100%,#0000 98%,#000)}
+ .slip::before{left:27px}
+ .slip form button{width:100%}
+ input{width:100%}
+ address{font-size:44px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <a class="name" href="#">SoleMate</a>
+ <nav><a href="#prices">Prices</a><a href="#ready">Is my pair ready?</a><a href="#visit">Hours</a></nav>
+ <a class="tel" href="tel:+441174960412">0117 496 0412</a>
+</header>
+
+<main>
+<section class="wrap stage" id="prices" aria-label="Repairs and prices">
+ <h1>New heels while you wait</h1>
+ <svg class="big" viewBox="80 90 1050 410" role="img" aria-label="Side view of a leather shoe showing the stitching, the sole and the heel">
+  <clipPath id="upper"><path d="M106 402C92 346 146 312 250 298C372 282 478 250 560 204L668 130C688 117 712 122 724 140L746 170C760 188 830 208 900 208C962 206 1018 164 1066 162C1092 168 1102 204 1103 252C1104 300 1102 340 1100 372L880 372C760 376 700 400 600 408C480 416 300 416 106 402Z"/></clipPath>
+  <g id="shoe">
+   <path fill="var(--ox)" d="M106 402C92 346 146 312 250 298C372 282 478 250 560 204L668 130C688 117 712 122 724 140L746 170C760 188 830 208 900 208C962 206 1018 164 1066 162C1092 168 1102 204 1103 252C1104 300 1102 340 1100 372L880 372C760 376 700 400 600 408C480 416 300 416 106 402Z"/>
+   <path fill="var(--dark)" d="M722 138C740 176 816 206 900 206C962 204 1016 170 1066 162C1034 200 970 228 892 230C806 230 738 196 722 138Z"/>
+   <path clip-path="url(#upper)" fill="none" stroke="#5a160d" stroke-width="5" stroke-linecap="round" d="M250 298C300 326 312 366 298 409M560 204C648 236 706 300 722 390M1004 182C992 260 1024 330 1100 346"/>
+   <path fill="none" stroke="var(--dark)" stroke-width="10" stroke-linecap="round" d="M588 196L626 226M620 173L658 203M652 150L690 180"/>
+   <path fill="var(--sole,#bd7c43)" d="M106 401C300 416 480 416 600 408C700 400 760 375 880 371L1101 371L1101 399L884 399C790 402 738 440 624 444L250 444C170 443 112 434 106 416Z"/>
+   <path fill="var(--heel,#35201a)" d="M884 398L1101 398L1096 444Q1095 448 1090 448L902 448Q897 448 896 444Z"/>
+   <path fill="none" stroke="var(--stitch,#f6ddb0)" stroke-width="var(--sw,4)" stroke-dasharray="11 8" d="M114 389C300 403 480 403 599 395C700 387 760 362 880 358L1096 358M232 303C282 330 292 364 282 397M546 213C632 243 690 303 707 373"/>
+  </g>
+  <g class="leads" stroke="var(--ink)" stroke-width="2.5" fill="var(--ink)">
+   <path d="M200 397V500"/><circle cx="200" cy="397" r="7" stroke="#fff"/>
+   <path d="M520 428V500"/><circle cx="520" cy="428" r="7" stroke="#fff"/>
+   <path d="M930 426V500"/><circle cx="930" cy="426" r="7" stroke="#fff"/>
+  </g>
+ </svg>
+ <ul class="prices">
+  <li data-part="stitch">
+   <div><span class="price"><small>from</small> £9</span><h3>Stitching</h3><p>2 working days</p></div>
+   <svg class="thumb" viewBox="85 90 1035 370" aria-hidden="true" style="--stitch:#ffd43b;--sw:18"><use href="#shoe"/></svg>
+  </li>
+  <li data-part="sole">
+   <div><span class="price">£65</span><h3>Full resole</h3><p>Leather or rubber, 5&nbsp;working&nbsp;days</p></div>
+   <svg class="thumb" viewBox="85 90 1035 370" aria-hidden="true" style="--sole:#ffd43b"><use href="#shoe"/></svg>
+  </li>
+  <li data-part="heel">
+   <div><span class="price">£14</span><h3>New heels</h3><p>Ready in 20 minutes</p></div>
+   <svg class="thumb" viewBox="85 90 1035 370" aria-hidden="true" style="--heel:#ffd43b"><use href="#shoe"/></svg>
+  </li>
+ </ul>
+</section>
+
+<div class="wrap lower">
+ <section class="slip" id="ready">
+  <h2>Is my pair ready?</h2>
+  <p>Your ticket number is the 4 digits on the yellow slip.</p>
+  <form novalidate>
+   <label for="ticket">Ticket number</label>
+   <input id="ticket" inputmode="numeric" maxlength="4" autocomplete="off">
+   <button>Check my pair</button>
+  </form>
+  <output for="ticket" aria-live="polite"></output>
+  <p class="keep">We keep a finished pair for 3&nbsp;months.</p>
+ </section>
+ <section id="visit">
+  <h2 hidden>Visit the shop</h2>
+  <address>3 Mill Lane</address>
+  <table>
+   <tr><th scope="row">Tuesday to Friday</th><td>9:00 to 17:30</td></tr>
+   <tr><th scope="row">Saturday</th><td>9:00 to 14:00</td></tr>
+   <tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr>
+  </table>
+  <a class="call" href="tel:+441174960412">0117 496 0412</a>
+ </section>
+</div>
+</main>
+<footer><div class="wrap">© 2027 SoleMate</div></footer>
+<script>
+const big = document.querySelector('.big');
+const marks = { stitch: [['--stitch', '#ffd43b'], ['--sw', '8']], sole: [['--sole', '#ffd43b']], heel: [['--heel', '#ffd43b']] };
+for (const item of document.querySelectorAll('[data-part]')) {
+  const set = on => marks[item.dataset.part].forEach(([k, v]) => on ? big.style.setProperty(k, v) : big.style.removeProperty(k));
+  item.addEventListener('pointerenter', () => set(true));
+  item.addEventListener('pointerleave', () => set(false));
+}
+const form = document.querySelector('form');
+const out = document.querySelector('output');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const number = form.querySelector('input').value.trim();
+  out.textContent = /^\d{4}$/.test(number)
+    ? `We can’t check ticket ${number} on this page yet. Ring 0117 496 0412 and read us the number.`
+    : 'Type all 4 digits from your yellow slip.';
+});
+</script>
+</body>
+</html>

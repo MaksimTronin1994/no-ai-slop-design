@@ -37,7 +37,7 @@ function loadPlaywright() {
       if (error.code !== "MODULE_NOT_FOUND") throw error;
     }
   }
-  console.error("Playwright is not installed here. Run probe.js in the browser's JavaScript tool instead.");
+  console.error("Playwright was not found from this folder. Set PLAYWRIGHT=/path/to/node_modules/playwright, or run probe.js in the browser's JavaScript tool instead.");
   process.exit(3);
 }
 

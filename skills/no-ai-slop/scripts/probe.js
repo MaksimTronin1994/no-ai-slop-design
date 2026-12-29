@@ -105,7 +105,7 @@
     const isDark = colour[0] + colour[1] + colour[2] < 300;
     return (colour[3] > 0.8 && (isDark || colourfulness(colour) > 70)) || styleOf(el).backgroundImage.includes("gradient");
   };
-  const filled = buttons.filter((el) => isFilled(el) && textOf(el) && boxOf(el).top < innerHeight && boxOf(el).bottom > 0);
+  const filled = buttons.filter((el) => isFilled(el) && textOf(el) && boxOf(el).top < innerHeight && boxOf(el).bottom > 0 && !el.closest("li, tr, [role=row]"));
   if (filled.length > 1) for (const el of filled) add(28, "several filled buttons on the first screen", textOf(el));
 
   /* Decoration and shape */
@@ -122,8 +122,9 @@
       const cell = parseFloat(s.backgroundSize);
       const isLattice = s.backgroundImage.includes("repeating") || (/px/.test(s.backgroundSize) && cell > 0 && cell <= 120);
       const isText = s.backgroundClip === "text" || s.webkitBackgroundClip === "text";
-      if (isLattice) add(17, "grid or dots behind", nameOf(el));
-      else add(16, isText ? "gradient text" : "gradient", nameOf(el));
+      const isSwatch = box.width < 80 || box.height < 40;
+      if (isLattice && !isSwatch) add(17, "grid or dots behind", nameOf(el));
+      if (!isLattice) add(16, isText ? "gradient text" : "gradient", nameOf(el));
     }
     const shadow = s.boxShadow.match(/^(\w+\([^)]*\)) (-?[\d.]+)px (-?[\d.]+)px ([\d.]+)px/);
     if (shadow && Number(shadow[4]) >= 12 && colourfulness(rgba(shadow[1])) > 60 && rgba(shadow[1])[3] > 0.1) add(16, "coloured glow", nameOf(el));

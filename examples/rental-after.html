@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rental desk</title><style>
+:root{--ink:#14160f;--sun:#ffd233;--late:#b3161b;--soft:#55584d;--line:#e2e2da}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;background:#fff;color:var(--ink);font-size:17px;line-height:1.35;font-variant-numeric:tabular-nums}
+.page{max-width:1248px;margin:0 auto;padding:0 24px 32px}
+header{display:flex;align-items:baseline;gap:40px;padding:20px 0 16px}
+h1{font-size:20px;margin-right:auto}
+header time,header strong{font-size:28px;font-weight:700}
+.takings strong{margin-left:10px}
+.floor{background:var(--sun);border-radius:20px;padding:24px 36px;display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:end}
+h2{font-size:20px;line-height:1.2}
+.free h2{display:flex;align-items:baseline;gap:14px;font-size:32px;letter-spacing:-.02em;white-space:nowrap}
+.free h2 b{font-size:128px;line-height:.9;letter-spacing:-.05em;margin-left:-2px}
+button{font-family:inherit;font-size:18px;font-weight:700;border:0;border-radius:10px;cursor:pointer;padding:16px 24px;background:var(--ink);color:#fff;margin-top:16px;width:100%}
+button:hover{background:#3a3e30}
+.quiet{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px;width:auto;margin:8px 0 0;padding:8px 0;font-size:17px;font-weight:400}
+.quiet:hover{background:none;text-decoration-thickness:3px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.stand{list-style:none;display:grid;grid-template-columns:repeat(3,160fr) 208fr 160fr;align-items:end;gap:20px}
+.stand li{text-align:center;font-weight:700}
+.stand svg{display:block;width:100%;height:auto;border-bottom:4px solid var(--ink)}
+.stand span{display:block;margin-top:10px}
+.day{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:64px;margin-top:28px}
+ol,ul{list-style:none}
+.returns ol{margin-top:4px}
+.returns li{display:grid;grid-template-columns:100px 1fr auto;gap:2px 20px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.returns li:last-child{border:0}
+.returns li>time{font-size:28px;font-weight:700;letter-spacing:-.02em}
+strong{font-size:19px}
+.returns li strong,.shop strong{display:block}
+.who{color:var(--soft)}
+.status{text-align:right}
+li.late>time,li.late .status{color:var(--late)}
+li.late .status{font-weight:700;font-size:19px}
+.returns li.now{display:flex;align-items:center;gap:14px;padding:0;border:0;height:28px;font-weight:700}
+.now::after{content:"";flex:1;height:3px;background:var(--ink)}
+.shop ul{margin-top:4px}
+.shop li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:center}
+.ready{text-align:right;white-space:nowrap}
+.fleet{margin-top:32px}
+.bar{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:14px}
+.bar i{height:24px;border-radius:4px}
+.a{background:var(--sun)}.l{background:var(--late)}.t{background:var(--ink)}.o{background:#c6c7bd}.w{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 6px);box-shadow:inset 0 0 0 2px var(--ink)}
+.key{margin-top:14px}
+.key li{display:flex;align-items:center;gap:10px;line-height:1.6}
+.key i{width:14px;height:14px;border-radius:3px;flex:none}
+.key span{margin-left:auto;font-weight:700}
+@media(max-width:900px){
+.page{padding:0 16px 32px}
+header{gap:4px 16px;flex-wrap:wrap;padding:14px 0}
+header time{font-size:24px}
+.takings{order:3;width:100%}header .takings strong{font-size:20px;margin-left:6px}
+.floor{margin:0 -16px;border-radius:0;padding:16px 16px 20px;grid-template-columns:1fr;gap:20px}
+.free h2{font-size:28px}.free h2 b{font-size:88px}
+button{margin-top:12px}
+.stand{gap:8px}
+.stand li{font-size:14px}.stand svg{border-bottom-width:3px}
+.day{grid-template-columns:1fr;gap:32px;margin-top:24px}
+.returns li{grid-template-columns:76px 1fr;padding:12px 0}
+.returns li>time{font-size:24px;align-self:start}
+.status{grid-column:2;text-align:left}
+}
+</style></head><body><div class="page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><g id="wheels" fill="none" stroke="currentColor" stroke-width="5"><circle cx="30" cy="62" r="24"/><circle cx="130" cy="62" r="24"/></g></defs>
+<symbol id="city" viewBox="0 0 160 90"><use href="#wheels"/><path d="M30 62L58 28H108L76 62ZM58 28L76 62M58 28L54 14M45 14H66M130 62L104 16L92 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ebike" viewBox="0 0 160 90"><use href="#wheels"/><path d="M30 62L58 28H108L76 62ZM58 28L76 62M58 28L54 14M45 14H66M130 62L104 16L92 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M82 55L101 36" stroke="currentColor" stroke-width="15" stroke-linecap="round"/></symbol>
+<symbol id="cargo" viewBox="0 0 208 90"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="62" r="24"/><circle cx="184" cy="68" r="18"/><path d="M30 62L52 28L72 62ZM52 28L48 14M39 14H60M52 34L94 30L104 68H162L184 68L166 22M94 30L90 12H80M72 62L104 68"/></g><path d="M108 34H162L154 61H114Z" fill="currentColor"/></symbol>
+</svg>
+
+<header><h1>Rental desk</h1><p class="takings">Revenue today <strong>&euro;412</strong></p><time datetime="11:20">11:20</time></header>
+
+<main>
+<section class="floor" aria-label="Free bikes">
+<div class="free"><h2><b>5</b> free now</h2><button type="button">New rental</button></div>
+<ul class="stand" aria-label="Free bikes: 3 city, 1 cargo, 1 e-bike">
+<li><svg viewBox="0 0 160 90" aria-hidden="true"><use href="#city"/></svg><span>City</span></li>
+<li><svg viewBox="0 0 160 90" aria-hidden="true"><use href="#city"/></svg><span>City</span></li>
+<li><svg viewBox="0 0 160 90" aria-hidden="true"><use href="#city"/></svg><span>City</span></li>
+<li><svg viewBox="0 0 208 90" aria-hidden="true"><use href="#cargo"/></svg><span>Cargo</span></li>
+<li><svg viewBox="0 0 160 90" aria-hidden="true"><use href="#ebike"/></svg><span>E-bike</span></li>
+</ul>
+</section>
+
+<div class="day">
+<section class="returns"><h2>Returns today</h2>
+<ol>
+<li class="late"><time>09:30</time><div><strong>City bike 04</strong><span class="who">M. Okafor, 2-day rental</span></div><div class="status">1 h 50 min overdue</div></li>
+<li class="late"><time>10:00</time><div><strong>Cargo bike 01</strong><span class="who">L. Brandt, 1-day rental</span></div><div class="status">1 h 20 min overdue</div></li>
+<li class="now">Now 11:20</li>
+<li><time>13:00</time><div><strong>City bike 11</strong><span class="who">S. Ito, 3-day rental</span></div><div class="status">in 1 h 40 min</div></li>
+<li><time>16:00</time><div><strong>E-bike 02</strong><span class="who">P. Novak, 1-day rental</span></div><div class="status">in 4 h 40 min</div></li>
+<li><time>18:00</time><div><strong>City bike 07</strong><span class="who">A. Diaz, 5-day rental</span></div><div class="status">in 6 h 40 min</div></li>
+</ol>
+</section>
+<aside>
+<section class="shop"><h2>In the workshop</h2>
+<ul>
+<li><div><strong>City bike 19</strong>Flat tyre</div><span class="ready">ready today</span></li>
+<li><div><strong>E-bike 05</strong>Brake pads</div><span class="ready">ready 31 Dec</span></li>
+</ul>
+</section>
+<section class="fleet"><h2>17 of 24 bikes are out</h2>
+<div class="bar" aria-hidden="true"><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="l"></i><i class="l"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="w"></i><i class="w"></i></div>
+<ul class="key">
+<li><i class="a"></i>Free<span>5</span></li>
+<li><i class="l"></i>Overdue<span>2</span></li>
+<li><i class="t"></i>Due later today<span>3</span></li>
+<li><i class="o"></i>Also rented out<span>12</span></li>
+<li><i class="w"></i>In the workshop<span>2</span></li>
+</ul>
+<button type="button" class="quiet">View all bikes</button>
+</section>
+</aside>
+</div>
+</main>
+</div></body></html>

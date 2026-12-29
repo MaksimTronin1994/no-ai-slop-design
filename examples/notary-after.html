@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harcourt Notary, 8 Chapel Row</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--desk:#14433a;--desk-2:#0f362f;--tint:#e8efec;--ink:#17202b;--soft:#515b66;--seal:#a92a24;--seal-2:#8a1f1a;--navy:#1d2b4f;--gilt:#d9bd77;--serif:"Libre Caslon Text",Georgia,serif}
+html{scroll-behavior:smooth}
+body{font:17px/1.55 "Public Sans",system-ui,sans-serif;background:#fff;color:var(--ink)}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+h1,h2{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h2{font-size:40px;line-height:1.1}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:88px}
+.name{display:flex;align-items:center;gap:12px;font:700 26px/1 var(--serif);text-decoration:none;white-space:nowrap}
+.name svg{width:40px;height:40px;flex:none}
+nav{display:flex;gap:32px;align-items:center}
+nav a{text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+nav .tel{font-weight:700;font-variant-numeric:tabular-nums}
+
+/* the desk */
+.desk{background:var(--desk);overflow:hidden}
+.table{position:relative;max-width:1280px;margin:0 auto;height:620px}
+.sheet{position:absolute;z-index:2;left:50%;top:40px;width:640px;margin-left:-320px;height:640px;background:#fff;padding:48px 56px}
+.small-print{margin-top:36px}
+.small-print i{display:block;height:7px;background:#dfe5e3;margin-bottom:11px}
+.sheet h1{font-size:56px;line-height:1.02;letter-spacing:-.01em}
+.sheet p{margin-top:18px}
+.sign{margin-top:28px;display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:end}
+.sign svg{width:34px;height:34px;color:var(--seal)}
+.sign .rule{height:34px;border-bottom:2px solid var(--ink)}
+.sign span{grid-column:2;padding-top:8px;font-size:14px;color:var(--soft)}
+.call{display:inline-block;margin-top:32px;background:var(--seal);color:#fff;font-weight:700;text-decoration:none;padding:16px 28px;border-radius:6px;font-variant-numeric:tabular-nums}
+.call:hover{background:var(--seal-2)}
+
+.passport{position:absolute;left:36px;top:74px;width:256px;height:364px;background:var(--navy);border-radius:6px 18px 18px 6px;transform:rotate(-6deg);box-shadow:7px 5px 0 #c9d5d1;color:var(--gilt);text-align:center;padding:44px 22px 0}
+.passport::before{content:"";position:absolute;left:12px;top:0;bottom:0;width:2px;background:#121d38}
+.passport b{display:block;font:400 26px/1 var(--serif)}
+.passport svg{display:block;width:92px;height:62px;margin:136px auto 0}
+.passport em{display:block;position:absolute;left:24px;right:18px;top:108px;font-style:normal;font-size:17px;line-height:1.35;color:#fff}
+
+.bill{position:absolute;right:48px;top:96px;width:268px;height:372px;background:var(--tint);transform:rotate(5deg);padding:30px 26px}
+.bill b{display:block;font:400 26px/1.1 var(--serif)}
+.bill em{display:block;margin-top:10px;font-style:normal;text-wrap:balance}
+.window{margin-top:26px;border:1.5px solid #9fb3ac;padding:14px 14px 6px;background:#fff}
+.bar{height:7px;background:#b9c9c3;margin-bottom:9px}
+.lines{margin-top:28px}
+
+.wafer{position:absolute;left:166px;top:462px;width:124px;height:124px;z-index:3}
+.pen{position:absolute;left:896px;top:490px;width:360px;height:40px;z-index:3;transform-origin:0 50%;transform:rotate(9deg)}
+
+/* fees */
+.fees{display:grid;grid-template-columns:240px 1fr;align-items:start;padding-top:72px;padding-bottom:80px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:baseline;padding:22px 24px 22px 0;border-bottom:1px solid #d5ddda}
+thead th{font-size:14px;font-weight:400;color:var(--soft);padding-top:0;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+tbody th{font:400 26px/1.25 var(--serif);width:58%}
+.parts{display:block;margin-top:4px;font:400 14px/1.5 "Public Sans",sans-serif;color:var(--soft)}
+.price{text-align:right;padding-right:0;font:600 26px/1.25 "Public Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+thead .price{font:400 14px/1.55 "Public Sans",sans-serif}
+
+/* visit: the brass plate by the door */
+.visit{background:var(--desk-2);color:#fff}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,640px) max-content;gap:80px;align-items:center;padding-top:80px;padding-bottom:80px}
+.plate{position:relative;background:var(--gilt);color:#2a210c;text-align:center;padding:52px 40px 48px;border-radius:6px}
+.plate::before{content:"";position:absolute;inset:14px;border:1.5px solid #8d7436}
+.plate::after{content:"";position:absolute;inset:24px;pointer-events:none;background:
+  radial-gradient(circle,#7a6229 6px,transparent 7px) 0 0/14px 14px no-repeat,
+  radial-gradient(circle,#7a6229 6px,transparent 7px) 100% 0/14px 14px no-repeat,
+  radial-gradient(circle,#7a6229 6px,transparent 7px) 0 100%/14px 14px no-repeat,
+  radial-gradient(circle,#7a6229 6px,transparent 7px) 100% 100%/14px 14px no-repeat}
+.plate h2{font-size:56px}
+.plate .floor{margin-top:18px;font:400 26px/1.35 var(--serif)}
+.plate p:last-child{margin-top:22px}
+.ask{font:400 40px/1.15 var(--serif);margin-bottom:10px}
+.visit a:focus-visible{outline-color:#fff}
+footer{padding:24px 0;font-size:14px;color:var(--soft)}
+
+@media(max-width:1180px){
+  .sheet{width:520px;margin-left:-260px;padding-left:40px;padding-right:40px}
+  .sheet h1{font-size:56px}
+  .passport{left:24px;width:214px;height:304px;padding:36px 16px 0}
+  .passport b{font-size:26px}
+  .passport em{top:90px;left:22px;font-size:14px}
+  .passport svg{margin-top:88px;width:74px;height:50px}
+  .bill{right:14px;width:222px;height:310px;padding:24px 18px;font-size:14px}
+  .bill b{font-size:26px}
+  .wafer{left:64px;top:430px;width:112px;height:112px}
+  .pen{left:auto;right:-90px;top:500px;width:300px;height:33px}
+  .visit .wrap{gap:48px}
+}
+@media(max-width:980px){
+  .table{height:auto;max-width:640px;padding:24px 24px 0;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+  .sheet{position:relative;grid-column:1/-1;left:auto;top:auto;margin:0;width:auto;height:auto;padding:36px 28px 40px}
+  .small-print,.wafer,.pen{display:none}
+  .passport,.bill{position:relative;left:auto;right:auto;top:auto;width:auto;height:250px;margin:28px 0 -14px}
+  .passport{transform:rotate(-4deg);padding:24px 12px 0}
+  .passport em{top:66px;left:18px;right:12px}
+  .passport svg{margin-top:96px;width:66px;height:44px}
+  .bill{transform:rotate(4deg);padding:20px 14px}
+  .window{margin-top:16px;padding:10px 10px 2px}
+  .lines{display:none}
+  .visit .wrap{grid-template-columns:1fr;gap:48px;max-width:720px}
+  .fees{display:block}
+  table{margin-top:28px}
+}
+@media(max-width:760px){
+  .wrap{padding:0 20px}
+  header .wrap{height:auto;padding-top:16px;padding-bottom:14px;flex-wrap:wrap}
+  .name{font-size:21px}
+  nav{gap:24px;width:100%;font-size:14px}
+  nav .tel{margin-left:auto}
+  .table{padding:20px 16px 0;column-gap:14px}
+  .sheet{padding:30px 24px 32px}
+  .sheet h1{font-size:40px}
+  .sign{margin-top:32px}
+  .call{display:block;text-align:center;margin-top:28px}
+  .passport b{font-size:26px}
+  .passport em{font-size:14px}
+  .bill{font-size:14px}
+  .bill b{font-size:21px}
+  .fees{padding-top:48px;padding-bottom:56px}
+  h2{font-size:26px}
+  table,tbody,tr,th,td{display:block}
+  thead{display:none}
+  table{border-top:2px solid var(--ink);margin-top:20px}
+  tr{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:18px 0;border-bottom:1px solid #d5ddda}
+  th,td{padding:0;border:0}
+  tbody th{width:auto;font-size:21px}
+  .price{grid-column:2;grid-row:1;width:auto;font-size:26px}
+  td{grid-column:1/-1;font-size:14px;margin-top:4px}
+  td:empty{display:none}
+  th:not(:has(.parts))+td{margin-top:-4px}
+  .visit .wrap{padding-top:40px;padding-bottom:56px;gap:36px}
+  .plate{padding:44px 24px 40px}
+  .plate h2{font-size:26px}
+  .plate .floor{font-size:21px}
+  .plate::after{inset:20px;transform:scale(1)}
+  .ask{font-size:26px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="seal" viewBox="0 0 100 100">
+    <path id="edge" fill="#a92a24" d=""/>
+    <circle cx="50" cy="50" r="37" fill="none" stroke="#d9786f" stroke-width="1.6"/>
+    <text x="50" y="62" text-anchor="middle" font-family="'Libre Caslon Text',Georgia,serif" font-size="34" fill="#fff">HN</text>
+  </symbol>
+</svg>
+
+<header id="top"><div class="wrap">
+  <a class="name" href="#top"><svg aria-hidden="true"><use href="#seal"/></svg>Harcourt Notary</a>
+  <nav><a href="#s">Fees</a><a href="#c">Find us</a></nav>
+</div></header>
+
+<main>
+<section class="desk" id="b" aria-label="What to bring">
+  <div class="table">
+    <div class="sheet">
+      <h1>Bring your document unsigned.</h1>
+      <p>You sign it at the appointment, in front of the notary. Bring your passport and proof of address too.</p>
+      <div class="sign" aria-hidden="true">
+        <svg viewBox="0 0 34 34"><path d="M7 11l20 20M27 11L7 31" stroke="currentColor" stroke-width="3.5"/></svg>
+        <div class="rule"></div>
+        <span>Your signature, left blank until then</span>
+      </div>
+      <a class="call" href="tel:+441174960588">Call 0117 496 0588 to book</a>
+      <div class="small-print" aria-hidden="true"><i style="width:100%"></i><i style="width:94%"></i><i style="width:98%"></i><i style="width:58%"></i></div>
+    </div>
+
+    <div class="passport">
+      <b>Passport</b>
+      <em>The original,<br>not a copy</em>
+      <svg viewBox="0 0 92 62" aria-hidden="true" fill="none" stroke="#d9bd77" stroke-width="3"><rect x="2" y="2" width="88" height="58" rx="10"/><circle cx="46" cy="31" r="12"/><path d="M2 31h32M58 31h32"/></svg>
+    </div>
+
+    <div class="bill">
+      <b>Proof of address</b>
+      <em>Less than 3 months old</em>
+      <div class="window" aria-hidden="true"><div class="bar" style="width:70%"></div><div class="bar" style="width:92%"></div><div class="bar" style="width:52%"></div></div>
+      <div class="lines" aria-hidden="true"><div class="bar"></div><div class="bar" style="width:86%"></div><div class="bar" style="width:94%"></div><div class="bar" style="width:40%"></div></div>
+    </div>
+
+    <svg class="wafer" aria-hidden="true"><use href="#seal"/></svg>
+
+    <svg class="pen" viewBox="0 0 360 40" aria-hidden="true">
+      <path d="M0 20L44 8L58 11V29L44 32Z" fill="#d9bd77"/>
+      <path d="M2 20H34" stroke="#17202b" stroke-width="1.6"/><circle cx="36" cy="20" r="3" fill="#17202b"/>
+      <path d="M58 9H104V31H58Z" fill="#0b0f14"/>
+      <rect x="104" y="4" width="10" height="32" fill="#d9bd77"/>
+      <path d="M114 4H338C352 4 360 11 360 20S352 36 338 36H114Z" fill="#1c232d"/>
+    </svg>
+  </div>
+</section>
+
+<section class="wrap fees" id="s">
+  <h2>Fees</h2>
+  <table>
+    <thead><tr><th scope="col">Service</th><th scope="col">How long</th><th scope="col" class="price">Price</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Power of attorney <span class="parts">One signature</span></th><td>30 minutes</td><td class="price">£95</td></tr>
+      <tr><th scope="row">Certified passport copy</th><td>10 minutes</td><td class="price">£40</td></tr>
+      <tr><th scope="row">Apostille <span class="parts">£75 fee and £45 government fee</span></th><td>Back in 3 working days</td><td class="price">£120</td></tr>
+      <tr><th scope="row">Home or hospital visit <span class="parts">Added to the service fee</span></th><td></td><td class="price">+ £60</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="visit" id="c">
+  <div class="wrap">
+    <div class="plate">
+      <h2>Harcourt Notary</h2>
+      <p class="floor">Second floor<br>8 Chapel Row</p>
+      <p>Monday to Friday, 9:30 to 17:00<br>By appointment</p>
+    </div>
+    <div class="away">
+      <p class="ask">Can’t come in?</p>
+      <p>The notary visits homes and hospitals.</p>
+      <a class="call" href="tel:+441174960588">Call 0117 496 0588</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2027 Harcourt Notary</div></footer>
+<script>
+/* scalloped edge of the wafer seal */
+const points = 36, path = Array.from({length: points}, (_, i) => {
+  const a = i / points * 2 * Math.PI, b = (i + .5) / points * 2 * Math.PI;
+  const at = (angle, r) => `${(50 + r * Math.cos(angle)).toFixed(2)} ${(50 + r * Math.sin(angle)).toFixed(2)}`;
+  return `${i ? '' : 'M' + at(a, 45)}Q${at(b, 52)} ${at((i + 1) / points * 2 * Math.PI, 45)}`;
+}).join('') + 'Z';
+document.getElementById('edge').setAttribute('d', path);
+</script>
+</body>
+</html>
