@@ -13,7 +13,7 @@ one. The work is finished only when a stranger would pick the new version over t
 | ![A page with a purple gradient title, glowing buttons, invented statistics and cards with coloured left borders](images/vet-before.png) | ![The same page: a dachshund as wide as the screen, with the three free times written along its side](images/vet-after.png) |
 
 The facts are the same on both sides. The invented numbers went out, and the free times, which were at the bottom, became the picture.
-Open [the whole page](examples/vet-after.html) to see the rabbit, the night number and what the tail does.
+[The whole page](examples/vet-after.html) also has a rabbit, a night number and a tail that moves.
 
 ## A page for a shoe repairer
 
@@ -48,7 +48,7 @@ A tool is open all day, so here nothing smiles: what is late comes first, and ev
 The pages on the left were made bad on purpose. Claude redid them with the skill, without photographs, and corrected them by looking at the
 pictures. The first try at the vet's page was clean and dull; what made the second one better is now a part of the skill, and the shoe
 repairer's and the notary's pages were made with it afterwards. One bow was taken off the laces by hand. All eight pages are in
-[examples](examples).
+[examples](examples). GitHub shows their code, so clone the repository and open them in a browser.
 
 ## Install
 
@@ -79,9 +79,9 @@ First, 49 rules in pairs: what goes out, what comes in, an example, and when it 
 |---|---|---|
 | Words | 1 to 10 | "Submit" becomes "Send application". |
 | Figures | 11 to 14 | "50,000+ happy plants" becomes "Repotting from £15". |
-| Decoration | 15 to 26 | Five colours become five jobs in order of time. |
+| Decoration | 15 to 26 | Four colours become four jobs in order of time. |
 | Layout | 27 to 36 | Four equal cards become one large figure on its curve. |
-| Behaviour | 37 to 46 | A message "Success!" becomes "Order deleted. Undo". |
+| Behaviour | 37 to 46 | A message "Success!" becomes "Cellar light removed. Undo". |
 | Judgement | 47 to 49 | The third grey line goes, the names get its room. |
 
 Read them all in [rules.md](skills/no-ai-slop/references/rules.md), or see them drawn in [PAIRS.md](PAIRS.md). The good sides are built from
