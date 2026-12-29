@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No AI slop: a design skill for Claude Code</title>
+<meta name="description" content="A skill for Claude Code that takes out what makes a page look generated and puts something made for that business in its place. 49 rules, four pages before and after.">
+<meta property="og:title" content="Wipe the slop off">
+<meta property="og:description" content="A design skill for Claude Code. 49 rules, four pages before and after.">
+<meta property="og:image" content="https://maksimtronin1994.github.io/no-ai-slop-design/images/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Sofia+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+
+<header class="wall">
+  <nav class="wide">
+    <a class="name" href="#top">no-ai-slop</a>
+    <span><a href="#rules">Rules</a><a href="#install">Install</a><a href="https://github.com/MaksimTronin1994/no-ai-slop-design">GitHub</a></span>
+  </nav>
+
+  <div class="wide intro" id="top">
+    <h1>Wipe the slop off</h1>
+    <div>
+      <p>A skill for Claude Code. Ask it to clean up a page: the glow and the invented numbers go, and something that fits the business comes in.</p>
+      <a class="btn" href="#install">Install the skill</a>
+    </div>
+  </div>
+
+  <div class="frame wide">
+    <div class="window" id="window">
+      <picture><source media="(max-width:700px)" srcset="site/img/vet-after-phone.webp"><img class="after" src="site/img/vet-after.webp" width="1280" height="650" alt="After: a dachshund as wide as the page, with three free times written along its side"></picture>
+      <div class="dirty"><picture><source media="(max-width:700px)" srcset="site/img/vet-before-phone.webp"><img class="before" src="site/img/vet-before.webp" width="1280" height="650" alt="Before: a purple gradient title, glowing buttons and invented statistics"></picture><img class="spill" src="site/goo-spill.svg" width="460" height="320" alt=""></div>
+      <i class="drips"></i>
+      <div class="squeegee">
+        <i class="goo"></i>
+        <svg class="handle" viewBox="0 0 230 120" aria-hidden="true"><path fill="#b52a17" d="M0 18 58 42v36L0 102z"/><rect fill="#e8432b" x="46" y="34" width="184" height="52" rx="26"/><path stroke="#b52a17" stroke-width="7" stroke-linecap="round" d="M120 50v20M144 50v20M168 50v20"/></svg>
+        <i class="holder"></i><i class="blade"></i>
+      </div>
+      <input type="range" min="0" max="100" value="50" aria-label="Wipe the page clean">
+    </div>
+    <div class="sill" role="group" aria-label="Choose a page">
+      <button aria-pressed="true" data-page="vet">Vet</button>
+      <button aria-pressed="false" data-page="shoes">Shoes</button>
+      <button aria-pressed="false" data-page="notary">Notary</button>
+      <button aria-pressed="false" data-page="rental">Bike hire</button>
+    </div>
+  </div>
+
+  <div class="wide told">
+    <p id="told" aria-live="polite">The free times used to sit at the bottom of the page. Now the dog carries them. "25,000+ happy pets" is gone because it was made up.</p>
+    <p>Open the page <a id="live-after" href="examples/vet-after.html">after</a> or <a id="live-before" href="examples/vet-before.html">before</a></p>
+  </div>
+</header>
+
+<main>
+  <section class="wide rules" id="rules">
+    <h2>49 things to take out, and what to put there</h2>
+    <div class="list">
+      <details name="group">
+        <summary>Words <span>10</span></summary>
+        <ol start="1">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r1" data-rule="1">Delete extra text</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r2" data-rule="2">Write plain copy</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r3" data-rule="3">Delete AI words</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r4" data-rule="4">Use words customers know</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r5" data-rule="5">No eyebrow labels</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r6" data-rule="6">Skip the greeting</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r7" data-rule="7">Buttons name the act</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r8" data-rule="8">Avoid unusual characters</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r9" data-rule="9">No separator characters</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r10" data-rule="10">Say what went wrong</a></li>
+        </ol>
+      </details>
+      <details name="group">
+        <summary>Figures <span>4</span></summary>
+        <ol start="11">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r11" data-rule="11">Don't invent numbers</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r12" data-rule="12">Write dates and numbers one way</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r13" data-rule="13">Line up your numbers</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r14" data-rule="14">Number only real steps</a></li>
+        </ol>
+      </details>
+      <details name="group" open>
+        <summary>Decoration <span>12</span></summary>
+        <ol start="15">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r15" data-rule="15">No coloured left borders</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r16" data-rule="16">No glows or gradients</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r17" data-rule="17">No grid backgrounds</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r18" data-rule="18">Emoji are not icons</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r19" data-rule="19">Never use the sparkles icon</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r20" data-rule="20">No fake live dots</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r21" data-rule="21">No arrows on buttons</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r22" data-rule="22">Don't draw your photos</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r23" data-rule="23">Beige is the new slop</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r24" data-rule="24">Change the default font and icons</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r25" data-rule="25">Use colour only for meaning</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r26" data-rule="26">Badges are for exceptions</a></li>
+        </ol>
+      </details>
+      <details name="group">
+        <summary>Layout <span>10</span></summary>
+        <ol start="27">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r27" data-rule="27">One strong visual anchor</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r28" data-rule="28">One primary button</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r29" data-rule="29">Keep every page the same width</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r30" data-rule="30">Align everything exactly</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r31" data-rule="31">Group related things</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r32" data-rule="32">Use fewer borders</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r33" data-rule="33">Match nested corners</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r34" data-rule="34">Don't squeeze text</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r35" data-rule="35">Use fewer font sizes</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r36" data-rule="36">Show logos, skip the names</a></li>
+        </ol>
+      </details>
+      <details name="group">
+        <summary>Behaviour <span>10</span></summary>
+        <ol start="37">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r37" data-rule="37">Make the full row clickable</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r38" data-rule="38">Highlight rows on hover</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r39" data-rule="39">Never nest modals</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r40" data-rule="40">No layout shift</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r41" data-rule="41">Use one skeleton</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r42" data-rule="42">Fix your scrollbar</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r43" data-rule="43">No toast for the obvious</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r44" data-rule="44">Stop fading everything in</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r45" data-rule="45">Keep filters in the URL</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r46" data-rule="46">Put controls next to what they change</a></li>
+        </ol>
+      </details>
+      <details name="group">
+        <summary>Judgement <span>3</span></summary>
+        <ol start="47">
+          <li><a href="skills/no-ai-slop/references/pairs.html#r47" data-rule="47">Critique it, then delete more</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r48" data-rule="48">Study real apps</a></li>
+          <li><a href="skills/no-ai-slop/references/pairs.html#r49" data-rule="49">Make it feel like one app</a></li>
+        </ol>
+      </details>
+    </div>
+    <div class="shown" id="shown"><a href="skills/no-ai-slop/references/pairs.html">See all 49 as pairs</a></div>
+  </section>
+
+  <section class="wide install" id="install">
+    <div>
+      <h2>Install</h2>
+      <pre><code id="commands">git clone https://github.com/MaksimTronin1994/no-ai-slop-design.git
+mkdir -p ~/.claude/skills
+cp -R no-ai-slop-design/skills/no-ai-slop ~/.claude/skills/</code></pre>
+      <button class="btn" id="copy">Copy the commands</button>
+      <h3>Then ask for it in your own words</h3>
+      <ul class="say">
+        <li>This page looks AI-generated. Clean it up.</li>
+        <li>Check the dashboard for slop. Don't change anything yet.</li>
+        <li>Build a pricing page.</li>
+      </ul>
+      <p>If your project has a design system, the skill follows that first. It asks before it changes a background colour, a font or the icons of something you already have.</p>
+      <p>You can use the <a href="https://github.com/MaksimTronin1994/no-ai-slop-design/blob/main/skills/no-ai-slop/references/rules.md">rules</a> and the <a href="https://github.com/MaksimTronin1994/no-ai-slop-design/blob/main/skills/no-ai-slop/references/compose.md">guide to composing a page</a> without Claude too.</p>
+    </div>
+    <div class="sign">
+      <svg viewBox="0 0 440 620" aria-hidden="true">
+        <path fill="#b36bf2" d="M14 578c-20-26 24-40 66-38 60 3 98-14 160-10 70 4 98 0 146 10 46 10 60 32 34 48-30 18-84 8-130 16-60 10-100 14-160 6-48-6-98-10-116-32z"/>
+        <path fill="#d5a6ff" d="M62 572c10-10 34-12 54-9 10 2 8 9-2 10-18 2-32 8-46 7-8 0-10-4-6-8z"/>
+        <path fill="#d9a800" d="M300 40h34a22 22 0 0 1 21 16l68 470a14 14 0 0 1-14 16h-60z"/>
+        <path fill="#ffd21f" fill-rule="evenodd" d="M112 24h196a26 26 0 0 1 25 20l64 500a20 20 0 0 1-20 24h-34a16 16 0 0 1-15-11l-8-25H100l-8 25a16 16 0 0 1-15 11H43a20 20 0 0 1-20-24L87 44a26 26 0 0 1 25-20zm50 30a13 13 0 0 0 0 26h96a13 13 0 0 0 0-26z"/>
+      </svg>
+      <p><b>Careful</b> The script finds what can be measured. About a third of the rules can't be, so somebody still has to look.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wide">
+  <p>The four "before" pages were made bad on purpose, for businesses that do not exist. Claude redid them with this skill, looked at the pictures and corrected them. The first dachshund for phones was a brick on legs. One bow was taken off the shoelaces by hand.</p>
+  <p><a href="https://github.com/MaksimTronin1994/no-ai-slop-design">Code on GitHub</a>, free under the <a href="https://github.com/MaksimTronin1994/no-ai-slop-design/blob/main/LICENSE">MIT licence</a></p>
+</footer>
+<script src="site/page.js"></script>
+</body>
+</html>

@@ -1,54 +1,50 @@
-# No AI slop, for interfaces
+[![A window with a web page behind it. A red squeegee wipes purple slime off the glass, and under it a clean page with a dachshund appears](images/hero.webp)](https://maksimtronin1994.github.io/no-ai-slop-design/)
 
-A skill for Claude Code that finds and removes the marks of a generated interface: coloured left borders, glowing buttons, labels
-over titles, emoji as icons, invented numbers, grey text that repeats the title.
+# No AI slop
 
-For each of them it knows what to put in the place instead. Then it composes the page again, because a clean page can still be a dull
-one. The work is finished only when a stranger would pick the new version over the old.
+A design skill for Claude Code. Ask it to clean up a page and it takes out what gives a generated page away: the glow, the sparkles,
+the coloured left borders, the 25,000 happy pets nobody counted. Then it fills the gap with something that fits the business,
+because a page that has only been emptied is boring too.
 
-## A page for a vet
+**[Open the live page](https://maksimtronin1994.github.io/no-ai-slop-design/)** and wipe four bad pages clean yourself.
 
-| Before | After |
-|---|---|
-| ![A page with a purple gradient title, glowing buttons, invented statistics and cards with coloured left borders](images/vet-before.png) | ![The same page: a dachshund as wide as the screen, with the three free times written along its side](images/vet-after.png) |
+## A shoe repairer
 
-The facts are the same on both sides. The invented numbers went out, and the free times, which were at the bottom, became the picture.
-[The whole page](examples/vet-after.html) also has a rabbit, a night number and a tail that moves.
+[![Before: a gradient, glowing buttons and invented statistics. After: a large brown shoe with lines from its stitching, sole and heel to the prices](images/shoes.webp)](https://maksimtronin1994.github.io/no-ai-slop-design/examples/shoes-after.html)
 
-## A page for a shoe repairer
+Three cards with emoji became one shoe, and each price points at the part it mends. Open the page
+[after](https://maksimtronin1994.github.io/no-ai-slop-design/examples/shoes-after.html) or
+[before](https://maksimtronin1994.github.io/no-ai-slop-design/examples/shoes-before.html).
 
-| Before | After |
-|---|---|
-| ![A page with an orange and pink gradient, glowing buttons, invented statistics and three cards with emoji](images/shoes-before.png) | ![The same page: a large shoe from the side, and three lines from its stitching, sole and heel to the price of each repair](images/shoes-after.png) |
+## A notary
 
-Each price hangs on the part it repairs. The [ticket check](examples/shoes-after.html) further down is a yellow slip, as in the shop.
+[![Before: a blue gradient, glowing buttons and invented statistics. After: a desk with a passport, a proof of address and a sheet with an empty line for the signature](images/notary.webp)](https://maksimtronin1994.github.io/no-ai-slop-design/examples/notary-after.html)
 
-## A page for a notary
+A notary has to watch you sign. So the page starts by asking you to bring the document unsigned, and makes no jokes. Open it
+[after](https://maksimtronin1994.github.io/no-ai-slop-design/examples/notary-after.html) or
+[before](https://maksimtronin1994.github.io/no-ai-slop-design/examples/notary-before.html).
 
-| Before | After |
-|---|---|
-| ![A page with a blue and purple gradient, glowing buttons, invented statistics and three cards with emoji](images/notary-before.png) | ![The same page: a desk with a passport, a proof of address and a sheet that says to bring the document unsigned, with an empty line for the signature](images/notary-after.png) |
+## A bike hire desk
 
-No jokes here. The first screen shows the one thing a visitor can get wrong: signing the paper at home.
+[![Before: a greeting, four statistic cards and a badge in every row. After: five free bikes drawn on yellow, then returns in order of time with the late ones in red](images/rental.webp)](https://maksimtronin1994.github.io/no-ai-slop-design/examples/rental-after.html)
 
-## 49 rules, each with its other half
+The shop keeps this one open all day. The late bikes come first and nobody says good morning. Open it
+[after](https://maksimtronin1994.github.io/no-ai-slop-design/examples/rental-after.html) or
+[before](https://maksimtronin1994.github.io/no-ai-slop-design/examples/rental-before.html).
 
-![Four rules as pairs: coloured left borders become a list in order of time, a grid background becomes the next ferry, a drawn sunset becomes a floor plan, four equal cards become one large tide time](images/pairs.png)
+The fourth page is the vet at the top, [after](https://maksimtronin1994.github.io/no-ai-slop-design/examples/vet-after.html) and
+[before](https://maksimtronin1994.github.io/no-ai-slop-design/examples/vet-before.html). All the "before" pages were made bad on
+purpose, for businesses that do not exist. Claude redid them with the skill, looked at the pictures and corrected them. That took a few
+rounds: the vet's first version was clean and dull, and on a phone the dachshund came out as a brick on legs. One bow was taken off the
+shoelaces by hand.
 
-See [all 49 pairs](PAIRS.md).
+## 49 rules
 
-## A screen for work
+[![Four rules as pairs: coloured left borders become a list in order of time, a grid background becomes the next ferry, a drawn sunset becomes a floor plan, four equal cards become one large tide time](images/pairs.png)](https://maksimtronin1994.github.io/no-ai-slop-design/#rules)
 
-| Before | After |
-|---|---|
-| ![A dashboard with a purple gradient, a greeting, four statistic cards and a badge in every row](images/rental-before.png) | ![The same screen: five free bikes drawn on yellow, returns in order of time with a line for now, and the minutes overdue](images/rental-after.png) |
-
-A tool is open all day, so here nothing smiles: what is late comes first, and everything fits one screen.
-
-The pages on the left were made bad on purpose. Claude redid them with the skill, without photographs, and corrected them by looking at the
-pictures. The first try at the vet's page was clean and dull; what made the second one better is now a part of the skill, and the shoe
-repairer's and the notary's pages were made with it afterwards. One bow was taken off the laces by hand. All eight pages are in
-[examples](examples). GitHub shows their code, so clone the repository and open them in a browser.
+Each rule says what to take out, what to put there and when to leave things alone. You can click through them on the
+[live page](https://maksimtronin1994.github.io/no-ai-slop-design/#rules), see them all as [pictures](PAIRS.md) or read them as
+[text](skills/no-ai-slop/references/rules.md).
 
 ## Install
 
@@ -58,53 +54,34 @@ mkdir -p ~/.claude/skills
 cp -R no-ai-slop-design/skills/no-ai-slop ~/.claude/skills/
 ```
 
-For one project only, copy the folder to `.claude/skills/` inside that project.
+Now it works in all your projects. If you want it in one project only, copy the folder to `.claude/skills/` inside that project.
 
 ## Use
 
-Ask in your own words, or type `/no-ai-slop`:
+Say it in your own words, or type `/no-ai-slop`:
 
 - "This page looks AI-generated. Clean it up."
-- "Check the dashboard for slop. Do not change anything yet."
-- "Build a pricing page", and the rules apply from the start.
+- "Check the dashboard for slop. Don't change anything yet."
+- "Build a pricing page."
 
-If your project has a design system, it wins over the skill. On an existing product, the skill asks before it touches the ground
-colour, the font or the icons.
+If your project has a design system, the skill follows that first. It asks before it changes a background colour, a font or the icons of
+something you already have.
 
 ## What is inside
 
-First, 49 rules in pairs: what goes out, what comes in, an example, and when it is fine as it is.
+- [rules.md](skills/no-ai-slop/references/rules.md) has the 49 rules.
+- [compose.md](skills/no-ai-slop/references/compose.md) is about putting a page together again once it is clean.
+- [pairs.html](skills/no-ai-slop/references/pairs.html) draws every rule twice, in HTML and CSS you can copy.
+- [audit.mjs](skills/no-ai-slop/scripts/audit.mjs) opens your page at desktop and phone width, saves pictures and lists what it can measure.
 
-| Group | Rules | For example |
-|---|---|---|
-| Words | 1 to 10 | "Submit" becomes "Send application". |
-| Figures | 11 to 14 | "50,000+ happy plants" becomes "Repotting from £15". |
-| Decoration | 15 to 26 | Four colours become four jobs in order of time. |
-| Layout | 27 to 36 | Four equal cards become one large figure on its curve. |
-| Behaviour | 37 to 46 | A message "Success!" becomes "Cellar light removed. Undo". |
-| Judgement | 47 to 49 | The third grey line goes, the names get its room. |
-
-Read them all in [rules.md](skills/no-ai-slop/references/rules.md), or see them drawn in [PAIRS.md](PAIRS.md). The good sides are built from
-a few small parts of HTML and CSS in [pairs.html](skills/no-ai-slop/references/pairs.html), free to copy.
-
-Second, a guide to [composing the page again](skills/no-ai-slop/references/compose.md): find the idea in the subject, choose what leads
-the first screen, lay it out, and put before and after side by side.
-
-Both are useful without Claude too.
-
-## The check
-
-A script looks for what can be measured in a rendered page, at desktop and phone width, and saves a picture of each. Run it from
-a project that has [Playwright](https://playwright.dev) installed:
+The first three are useful without Claude too. The script needs [Playwright](https://playwright.dev) in the project you run it from:
 
 ```bash
 node ~/.claude/skills/no-ai-slop/scripts/audit.mjs --out slop-audit https://example.com
 ```
 
-Without Playwright, paste [probe.js](skills/no-ai-slop/scripts/probe.js) into the browser console.
-
-A finding is a place to look, not a verdict. About a third of the rules cannot be measured and need eyes. The word checks know
-English only.
+If you don't have Playwright, paste [probe.js](skills/no-ai-slop/scripts/probe.js) into the browser console. Either way, about a third of
+the rules can't be measured and the word checks only know English, so somebody still has to look.
 
 ## License
 
